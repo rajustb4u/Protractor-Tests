@@ -14,7 +14,7 @@
     "promise": "8.0.0",
     "protractor": "5.1.2",
     "phantomjs-prebuilt": "2.1.14",
-    "nodemailer":"4.0.1",
+    "nodemailer":"7.0.7",
     "util":"0.10.3",
     "child_process":"1.0.2"
   },
